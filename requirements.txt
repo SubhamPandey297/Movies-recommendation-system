@@ -1,10 +1,7 @@
-time  
-streamlit 
-pickle
+streamlit
 joblib
 nltk
-pandas 
-sklearn
+pandas
+scikit-learn
 requests
-requests.adapters 
-urllib3.util.retry
+urllib3
